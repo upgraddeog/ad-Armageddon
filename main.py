@@ -4,14 +4,13 @@ from openai_module import (
     generate_ad_variants, suggest_keywords, summarize_insights,
     analyze_ad_creative, generate_tags_from_metrics, budget_recommendation
 )
-import schedule
-import threading
-import time
-
 st.set_page_config(page_title="Advertising Armageddon", layout="wide")
 
 # --- Sidebar Branding ---
-st.sidebar.image("https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/OpenAI_Logo.svg/512px-OpenAI_Logo.svg.png", width=160)
+st.sidebar.image(
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/OpenAI_Logo.svg/512px-OpenAI_Logo.svg.png",
+    width=160,
+)
 st.sidebar.title("🧭 Navigation")
 
 selection = st.sidebar.radio("Choose Section", [
